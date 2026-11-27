@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cleargate": {
+      "type": "http",
+      "url": "https://api.klisten.co.kr/mcp/cleargate",
+      "oauth": {
+        "clientId": "fdc52617-bd83-47d4-8db8-d8d4f04df5a6",
+        "callbackPort": 8080,
+        "scopes": "content:check"
+      }
+    }
+  }
+}

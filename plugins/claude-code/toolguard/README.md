@@ -1,11 +1,7 @@
-# ToolGuard — claude-code client candidate
+# Klisten ToolGuard
 
-This package preserves the existing ToolGuard product identity and a setup skill for future configuration. No supported per-host public OAuth configuration was adopted from the inspected legacy material.
+The included Claude Code MCP source configuration uses the existing approved public client `d09e75e9-08e1-47ac-89f8-ae20c28dc69b`, `https://api.klisten.co.kr/mcp/toolguard`, and native callback `http://localhost:8080/callback`. No client secret is needed.
 
-This is a setup-only placeholder with no active MCP server configuration. It provides no verified connected product workflow. AgentSafe and DealGate remain unfinished where applicable. Source listing coverage is not evidence that this product is functional or installable.
+The requested permissions are the original `gate:check attestations:read toolguard:private-negative` set. Use an existing authorized account and backing key. Review and explicitly select intended permissions; private-negative access retains the existing complete-set requirement. Connecting does not add key scopes, roles or spending authority, create keys, or perform paid checks.
 
-Readiness remains false in readiness.json. Marketplace approval, actual host installation, and host parser acceptance are not asserted. The Claude Code and Cursor executables were unavailable for this build, so native validation has not been run. Review the included setup skill and readiness notes before configuring a connection. Do not create a duplicate of an existing remote product identity.
-
-This package contains only public client configuration, setup instructions, documentation, and an icon. It does not contain a backend engine or database. The MIT license in LICENSE applies only to the contents distributed in this package. It does not license the Klisten server, hosted API implementation, databases, private code, or other materials outside this package. Access to hosted services remains subject to their applicable terms and authorization.
-
-Publisher: Klisten Inc. Product information: https://klisten.co.kr/products. Documentation: https://klisten.co.kr/docs.html. Support: https://klisten.co.kr/customer-guide.html. Privacy: https://klisten.co.kr/privacy.html. Terms: https://klisten.co.kr/terms.html.
+Source configuration, local parser/configuration-load checks, production activation, actual user installation/OAuth and marketplace approval are separate evidence states. Readiness flags remain false; no real user connection or business action is claimed. MIT covers these client materials only and does not license server engines or hosted services.

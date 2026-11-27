@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "deadlineengine": {
+      "type": "http",
+      "url": "https://api.klisten.co.kr/mcp/deadlineengine",
+      "oauth": {
+        "clientId": "43502224-1ccd-4c04-8900-b85e1d153630",
+        "callbackPort": 8080,
+        "scopes": "deadline:compute deadline:diff"
+      }
+    }
+  }
+}

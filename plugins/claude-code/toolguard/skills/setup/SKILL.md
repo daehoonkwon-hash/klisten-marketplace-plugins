@@ -1,15 +1,8 @@
 ---
-name: setup
-description: Set up ToolGuard and inspect its available tools.
+name: klisten-toolguard-setup
+description: Configure the existing ToolGuard public MCP client with its original three permissions.
 ---
 
-Confirm the configured server and authentication with the user. Never request secret values in chat.
-Use tools/list to confirm the inventory below before calling a tool. Explain required organization identifiers and prerequisites from input schemas. Do not invent tenant IDs or claim an unrun operation succeeded.
+Use the included `.mcp.json` for the ToolGuard HTTP endpoint and native8080 callback. Complete the existing account sign-in and owner consent flow with an already-authorized backing key. The original permission string is `gate:check attestations:read toolguard:private-negative`; private-negative access retains the existing complete-set rule and explicit permission selection.
 
-Included services: toolguard.
-
-
-
-Inspect tools/list input schemas for all inputs. Parent extensions are included here once; do not install them as separate products.
-
-This candidate has no active MCP connection. Do not claim the listed operations are currently available. Follow readiness.json; do not activate staged parent settings or invent an endpoint.
+Do not mint keys, expand scopes or roles, change limits, or run paid checks merely to validate installation. Local source/configuration validation does not establish a real user connection, product action or marketplace approval. Report these states separately and retain existing readiness flags until independently verified.

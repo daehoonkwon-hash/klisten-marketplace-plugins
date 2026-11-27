@@ -1,15 +1,10 @@
 ---
 name: setup
-description: Set up ToolRank and inspect its available tools.
+description: Connect ToolRank using its existing base interface.
 ---
 
-Confirm the configured server and authentication with the user. Never request secret values in chat.
-Use tools/list to confirm the inventory below before calling a tool. Explain required organization identifiers and prerequisites from input schemas. Do not invent tenant IDs or claim an unrun operation succeeded.
+Confirm the configured server is `https://api.klisten.co.kr/mcp/toolrank`. Authenticate through Claude Code `/mcp` using the existing account and an already permitted key. The source configuration requests only `tools:read`. Provider callback registration, matching service configuration and resource authorization must already be approved. Never request secret values in chat.
 
-Included services: toolrank.
+After an authorized connection, inspect `tools/list` for `toolrank_tools_list` and `toolrank_tools_get` and follow the current input schemas. Read the tool metadata available to the existing account using the current input schemas. Do not invent identifiers, provision keys/permissions, change existing limits, or claim an unrun operation succeeded.
 
-
-
-Inspect tools/list input schemas for all inputs. Parent extensions are included here once; do not install them as separate products.
-
-This candidate has no active MCP connection. Do not claim the listed operations are currently available. Follow readiness.json; do not activate staged parent settings or invent an endpoint.
+Actual user OAuth sign-in and the product workflow remain unverified. Follow readiness.json when describing readiness.

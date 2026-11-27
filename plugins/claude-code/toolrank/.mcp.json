@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "toolrank": {
+      "type": "http",
+      "url": "https://api.klisten.co.kr/mcp/toolrank",
+      "oauth": {
+        "clientId": "c9b928bb-86a0-4ac5-806f-4a6fcb48204a",
+        "callbackPort": 8080,
+        "scopes": "tools:read"
+      }
+    }
+  }
+}

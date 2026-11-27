@@ -3,13 +3,13 @@
   "displayName": "ActionCheck",
   "origin": "legacy",
   "submissionReady": false,
-  "configuration": "parent-extension-staged-disabled",
+  "configuration": "registered-basic-oauth-source-and-native-entry-verified-extensions-staged",
   "marketplaceIdentityVerifiedByThisBuild": false,
   "actualHostInstallationVerified": false,
   "licenseApprovedForPublicDistribution": true,
   "published": false,
   "submittedByThisBuild": false,
-  "reason": "Extension OAuth scopes are staged; active legacy parent contract must be preserved until separately verified cutover. No active MCP config is installed here.",
+  "reason": "Registered public OAuth client/native8080, matching deployed gateway/API configuration, and anonymous authorization entry302 verified on2026-11-27. Actual native user installation/sign-in, business workflow and marketplace approval remain unverified. Connecting does not expand existing API-key scopes, roles or spending limits. Only actions:check is active; Underwrite extensions remain staged and disabled.",
   "licenseScope": "client-only",
   "licenseApprovalDate": "2026-10-19"
 }

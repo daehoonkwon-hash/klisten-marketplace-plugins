@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "toolguard": {
+      "type": "http",
+      "url": "https://api.klisten.co.kr/mcp/toolguard",
+      "oauth": {
+        "clientId": "d09e75e9-08e1-47ac-89f8-ae20c28dc69b",
+        "callbackPort": 8080,
+        "scopes": "gate:check attestations:read toolguard:private-negative"
+      }
+    }
+  }
+}

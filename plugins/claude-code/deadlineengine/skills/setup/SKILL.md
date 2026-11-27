@@ -1,15 +1,10 @@
 ---
 name: setup
-description: Set up DeadlineEngine and inspect its available tools.
+description: Connect DeadlineEngine using its existing base interface.
 ---
 
-Confirm the configured server and authentication with the user. Never request secret values in chat.
-Use tools/list to confirm the inventory below before calling a tool. Explain required organization identifiers and prerequisites from input schemas. Do not invent tenant IDs or claim an unrun operation succeeded.
+Confirm the configured server is `https://api.klisten.co.kr/mcp/deadlineengine`. Authenticate through Claude Code `/mcp` using the existing account and an already permitted key. The source configuration requests only `deadline:compute deadline:diff`. Provider callback registration, matching service configuration and resource authorization must already be approved. Never request secret values in chat.
 
-Included services: deadlineengine.
+After an authorized connection, inspect `tools/list` for `deadline_compute` and `deadline_diff` and follow the current input schemas. Use the current tool input schemas for the supplied deadline computation or comparison inputs. Do not invent identifiers, provision keys/permissions, change existing limits, or claim an unrun operation succeeded.
 
-
-
-Inspect tools/list input schemas for all inputs. Parent extensions are included here once; do not install them as separate products.
-
-This candidate has no active MCP connection. Do not claim the listed operations are currently available. Follow readiness.json; do not activate staged parent settings or invent an endpoint.
+Actual user OAuth sign-in and the product workflow remain unverified. Follow readiness.json when describing readiness.

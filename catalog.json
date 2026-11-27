@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-10-19",
+  "asOf": "2026-11-27",
   "products": [
     {
       "product": "toolguard",
       "displayName": "ToolGuard",
       "origin": "legacy",
       "submissionReady": false,
-      "configuration": "cursor-static-public-oauth-adopted-claude-native-callback-blocked-validation-pending",
+      "configuration": "Claude Code existing ToolGuard scoped public OAuth source config included; actual native workflows and marketplace approval unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -22,7 +22,7 @@
       "displayName": "ToolRank",
       "origin": "legacy",
       "submissionReady": false,
-      "configuration": "unset-no-adoptable-host-oauth-evidence",
+      "configuration": "Claude Code base tools:read public OAuth source config included; actual native workflows and marketplace approval unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -38,7 +38,7 @@
       "displayName": "AgentScore",
       "origin": "legacy",
       "submissionReady": false,
-      "configuration": "unset-no-adoptable-host-oauth-evidence",
+      "configuration": "Claude Code base agents:read public OAuth source config included; scope-bearing API key required; actual native workflows and marketplace approval unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -62,7 +62,7 @@
       "displayName": "ClearGate",
       "origin": "legacy",
       "submissionReady": false,
-      "configuration": "unset-no-adoptable-host-oauth-evidence",
+      "configuration": "Claude Code base content:check public OAuth source config included; actual native workflows and marketplace approval unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -70,7 +70,7 @@
       "displayName": "ActionCheck",
       "origin": "legacy",
       "submissionReady": false,
-      "configuration": "parent-extension-staged-disabled",
+      "configuration": "Claude Code base actions:check public OAuth source config included; extensions staged; actual native workflows and marketplace approval unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -86,7 +86,7 @@
       "displayName": "DeadlineEngine",
       "origin": "legacy",
       "submissionReady": false,
-      "configuration": "unset-no-adoptable-host-oauth-evidence",
+      "configuration": "Claude Code base deadline:compute and deadline:diff public OAuth source config included; actual native workflows and marketplace approval unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {

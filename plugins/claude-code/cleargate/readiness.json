@@ -3,13 +3,13 @@
   "displayName": "ClearGate",
   "origin": "legacy",
   "submissionReady": false,
-  "configuration": "unset-no-adoptable-host-oauth-evidence",
+  "configuration": "registered-scoped-oauth-source-and-native-entry-verified",
   "marketplaceIdentityVerifiedByThisBuild": false,
   "actualHostInstallationVerified": false,
   "licenseApprovedForPublicDistribution": true,
   "published": false,
   "submittedByThisBuild": false,
-  "reason": "No supported per-host public OAuth client config adopted from inspected legacy sources. This setup-only placeholder does not connect a server.",
+  "reason": "Registered public OAuth client/native8080, matching deployed gateway/API configuration, and anonymous authorization entry302 verified on2026-11-27. Actual native user installation/sign-in, business workflow and marketplace approval remain unverified. Connecting does not expand existing API-key scopes, roles or spending limits. OAuth connection does not issue or renew content-use grants.",
   "licenseScope": "client-only",
   "licenseApprovalDate": "2026-10-19"
 }

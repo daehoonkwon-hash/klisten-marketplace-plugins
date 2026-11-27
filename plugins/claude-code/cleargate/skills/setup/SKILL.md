@@ -1,15 +1,8 @@
 ---
-name: setup
-description: Set up ClearGate and inspect its available tools.
+name: klisten-cleargate-setup
+description: Configure the Klisten cleargate public MCP client at its existing base permission.
 ---
 
-Confirm the configured server and authentication with the user. Never request secret values in chat.
-Use tools/list to confirm the inventory below before calling a tool. Explain required organization identifiers and prerequisites from input schemas. Do not invent tenant IDs or claim an unrun operation succeeded.
+Use the included `.mcp.json` for `https://api.klisten.co.kr/mcp/cleargate` with the public client and native8080 callback already configured. Complete the existing owner sign-in/consent flow using an already-authorized key with `content:check`. Do not create keys, add permissions, enroll organizations or perform paid work to make setup appear successful. Check an existing signed licensed content grant against a supplied intent. No content fetch, grant/license creation, payment or execution.
 
-Included services: cleargate.
-
-
-
-Inspect tools/list input schemas for all inputs. Parent extensions are included here once; do not install them as separate products.
-
-This candidate has no active MCP connection. Do not claim the listed operations are currently available. Follow readiness.json; do not activate staged parent settings or invent an endpoint.
+Source configuration does not establish activation, native installation, a successful user flow or marketplace approval. Report these states separately.

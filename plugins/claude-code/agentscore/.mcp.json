@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "agentscore": {
+      "type": "http",
+      "url": "https://api.klisten.co.kr/mcp/agentscore",
+      "oauth": {
+        "clientId": "b90cfc25-f4e3-4ad8-b427-598cb74132de",
+        "callbackPort": 8080,
+        "scopes": "agents:read"
+      }
+    }
+  }
+}
