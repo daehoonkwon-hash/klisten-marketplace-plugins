@@ -271,8 +271,7 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -281,8 +280,7 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -291,8 +289,7 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -301,8 +298,7 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -311,8 +307,7 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -321,8 +316,7 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -331,8 +325,7 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -341,8 +334,7 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -351,12 +343,11 @@
       "origin": "portfolio40-additional-MIT-source-only",
       "submissionReady": false,
       "nativeInstallable": false,
-      "oauthClientId": null,
-      "configuration": "unset-no-registered-product-oauth-endpoint",
+      "configuration": "Host-specific public OAuth source configs present; native package validation unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     }
   ],
-  "productCount": 27,
+  "productCount": 40,
   "absorbedExtensionsAreSeparateProducts": false,
   "allProductsWorking": false,
   "submissionReady": false,
