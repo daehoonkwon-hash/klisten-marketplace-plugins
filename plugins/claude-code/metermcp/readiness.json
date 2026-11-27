@@ -3,13 +3,13 @@
   "displayName": "MeterMCP",
   "origin": "legacy",
   "submissionReady": false,
-  "configuration": "parent-extension-staged-disabled",
+  "configuration": "base-public-oauth-config-included-extensions-staged",
   "marketplaceIdentityVerifiedByThisBuild": false,
   "actualHostInstallationVerified": false,
   "licenseApprovedForPublicDistribution": true,
   "published": false,
   "submittedByThisBuild": false,
-  "reason": "Extension OAuth scopes are staged; active legacy parent contract must be preserved until separately verified cutover. No active MCP config is installed here.",
+  "reason": "Public OAuth configuration is included for the existing MeterMCP Claude client, registered localhost:8080 callback and meter:read usage interface. InvoiceAudit/SLAudit extensions remain staged. Claude Code 2.1.304 native package validation passed. Actual user installation, OAuth sign-in, product workflow and marketplace approval remain unverified. Source publication does not establish marketplace publication or approval.",
   "licenseScope": "client-only",
   "licenseApprovalDate": "2026-10-19"
 }

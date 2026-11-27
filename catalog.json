@@ -14,7 +14,7 @@
       "displayName": "PatchProof",
       "origin": "legacy",
       "submissionReady": false,
-      "configuration": "cursor-static-public-oauth-adopted-production-mcp-verified-package-validation-pending",
+      "configuration": "Claude Code and Cursor public OAuth source configs included; actual user OAuth/workflows and marketplace approval unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
@@ -46,7 +46,7 @@
       "displayName": "MeterMCP",
       "origin": "legacy",
       "submissionReady": false,
-      "configuration": "parent-extension-staged-disabled",
+      "configuration": "Claude Code base meter:read public OAuth and Cursor bearer-variable source configs included; extensions staged; actual user workflows and marketplace approval unverified",
       "marketplaceIdentityVerifiedByThisBuild": false
     },
     {
