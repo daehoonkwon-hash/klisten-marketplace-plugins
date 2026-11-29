@@ -1,0 +1,20 @@
+{
+  "companyAppId": "plugin_asdk_app_6ac98ebd51908191980b9f544c8ced35",
+  "publishedVersion": "0.1.2",
+  "video": "ModelRoute_review_20261130.mp4",
+  "sha256": "d8df54e76bf08f1c6a85788a8ade90fc21145242fcb3cc423416793d18707cdd",
+  "durationSeconds": 180,
+  "resolution": "1100x950",
+  "format": "H264 MP4",
+  "audio": false,
+  "capture": "Real continuous X11 screen recording. Top 40 pixels cropped uniformly to remove unrelated notification; no time edits, replacements, or simulated frames.",
+  "positiveCases": 5,
+  "serverMatchedCalls": 5,
+  "negativeCases": "Three unsupported capability explanations; no server rejection claim.",
+  "metadataLimitations": "Catalog metadata only, no inference/purchase/availability or complete price guarantee.",
+  "productionOriginalRestored": true,
+  "sshExpiryRestored": true,
+  "uploaded": false,
+  "newReviewSubmitted": false,
+  "reasonNoNewReview": "Version 0.1.2 already Published; do not duplicate submission."
+}
